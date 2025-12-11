@@ -1,0 +1,19 @@
+{
+  "palavras_chave": [
+    "python",
+    "desenvolvedor"
+  ],
+  "localizacoes": [
+    "São Paulo",
+    "Remoto"
+  ],
+  "salario_minimo": 2500,
+  "salario_maximo": 3000,
+  "tipos_contrato": [
+    "CLT"
+  ],
+  "aceita_remoto": true,
+  "palavras_excluir": [],
+  "email_notificacao": "italo.ss2007@gmail.com",
+  "telegram_chat_id": ""
+}
